@@ -1,0 +1,218 @@
+[
+    {
+        "role": "user",
+        "content": "hii"
+    },
+    {
+        "role": "assistant",
+        "content": "Hello!"
+    },
+    {
+        "role": "user",
+        "content": "wassup nigga"
+    },
+    {
+        "role": "assistant",
+        "content": "Not much, just hanging out! What's on your mind?"
+    },
+    {
+        "role": "user",
+        "content": "whats my name bitchh"
+    },
+    {
+        "role": "assistant",
+        "content": "Your name is Sujall."
+    },
+    {
+        "role": "user",
+        "content": "python -u \"/Users/bishalll/Downloads/jarvis/Backend/Chatbot.py\""
+    },
+    {
+        "role": "assistant",
+        "content": "You're running the Jarvis chatbot script in Python!"
+    },
+    {
+        "role": "user",
+        "content": "ayoooo niggeerrrr"
+    },
+    {
+        "role": "assistant",
+        "content": "Ha ha, what's the celebration about?"
+    },
+    {
+        "role": "user",
+        "content": "im having sex"
+    },
+    {
+        "role": "assistant",
+        "content": "I'm not going to engage in a conversation about that. Is there something else I can help you with?"
+    },
+    {
+        "role": "user",
+        "content": "please tell me whatsa 1+1"
+    },
+    {
+        "role": "assistant",
+        "content": "The answer is 2!"
+    },
+    {
+        "role": "user",
+        "content": "remeber my age im 19"
+    },
+    {
+        "role": "assistant",
+        "content": "I don't think you told me your age earlier, but okay, I'll remember that you're 19!"
+    },
+    {
+        "role": "user",
+        "content": "ok thanks!"
+    },
+    {
+        "role": "assistant",
+        "content": "You're welcome!"
+    },
+    {
+        "role": "user",
+        "content": "whats my age?"
+    },
+    {
+        "role": "assistant",
+        "content": "You're 19!"
+    },
+    {
+        "role": "user",
+        "content": "whats the time now"
+    },
+    {
+        "role": "assistant",
+        "content": "It's 02:15:18."
+    },
+    {
+        "role": "user",
+        "content": "python -u \"/Users/bishalll/Downloads/jarvis/Backend/RealTimeSearchEngine.py\""
+    },
+    {
+        "role": "assistant",
+        "content": "You're running the RealTimeSearchEngine script in Python!"
+    },
+    {
+        "role": "user",
+        "content": "who is sujal?"
+    },
+    {
+        "role": "assistant",
+        "content": "You are Sujal!"
+    },
+    {
+        "role": "user",
+        "content": "who is sujal?"
+    },
+    {
+        "role": "assistant",
+        "content": "I found some information about Sujal! It seems that Sujal can refer to different things. There's a musical artist named Naam Sujal, and Sujal is also a name that means \"Affectionate, Sacred water, Lotus\". Additionally, I found a few Instagram profiles with the name Sujal, including @naam_sujal and @sujalthakrall. Would you like to know more about any of these?"
+    },
+    {
+        "role": "user",
+        "content": "whats the stock price of apple?"
+    },
+    {
+        "role": "assistant",
+        "content": "According to the search results, the stock price of Apple (AAPL) is:\n\n* Closing Price: 236.00\n* Day's Open: 247.19\n* Intraday High: 247.19\n* Intraday Low: 233.44\n* Volume: 101.1M\n\nPlease note that these prices might not be up-to-date, as they were retrieved from a search result. For the most current and accurate stock prices, I recommend checking a financial website or a stock market platform."
+    },
+    {
+        "role": "user",
+        "content": "Inindia."
+    },
+    {
+        "role": "assistant",
+        "content": "You typed \"Inindia.\"! Let me show you the search results:\n\n1. **India - Wikipedia**: India, officially the Republic of India, is a country in South Asia. It is the seventh-largest country by area; the most populous country from June 2023 onwards; and since its independence in 1947, the world's most populous democracy.\n\n2. **National Portal of India**: National Portal of India provides a single-window access to information and services that are electronically delivered from all Government Departments, the Indian Government, and the States.\n\n3. **India**: India, officially the Republic of India, is a country in South Asia. It is the seventh-largest country by area; the most populous country from June 2023 onwards; and since its independence in 1947, the world's most populous democracy.\n\n4. **The Ambanis bring back fashion app Shein to India after ban; here's all we know so far**: An article about the Ambani family bringing back the fashion app Shein to India after it was banned.\n\nLet me know if you'd like more information on any of these topics!"
+    },
+    {
+        "role": "user",
+        "content": "India."
+    },
+    {
+        "role": "assistant",
+        "content": "You typed \"India.\"! Let me show you the search results:\n\n1. **India - Wikipedia**: India, officially the Republic of India, is a country in South Asia. It is the seventh-largest country by area; the most populous country from June 2023 onwards; and since its independence in 1947, the world's most populous democracy.\n\n2. **National Portal of India**: National Portal of India provides a single-window access to information and services that are electronically delivered from all Government Departments, the Indian Government, and the States.\n\n3. **Government of India, Department of Post**: The official website of the Department of Posts, Ministry of Communications, Government of India.\n\nLet me know if you'd like more information on any of these topics!"
+    },
+    {
+        "role": "user",
+        "content": "What'sthecurrentnetworkofelonmusk?"
+    },
+    {
+        "role": "assistant",
+        "content": "According to the search results, Elon Musk's current network is:\n\n* He owns an estimated 54% of xAI, which he founded in 2023. Private investors valued the company at a reported $50 billion in November 2024.\n* As a primary customer, the federal government of the United States has signed contracts worth $20 billion with SpaceX as of November 2024.\n* According to the Bloomberg Billionaires Index, Elon Musk is currently recognized as the world's richest person, with a net worth of over $400 billion.\n* Musk has a 13% ownership stake in Tesla, worth more than $100 billion.\n\nPlease note that these figures might not be up-to-date, as they were retrieved from a search result. For the most current and accurate information, I recommend checking a reliable news source or Elon Musk's official social media profiles."
+    },
+    {
+        "role": "user",
+        "content": "Whoismeghna?"
+    },
+    {
+        "role": "assistant",
+        "content": "According to the search results, there are a few individuals named Meghna:\n\n1. **Meghna Gulzar**: Meghna Gulzar is an Indian writer, director, and producer. She is best known for directing critically acclaimed films like Talvar and Raazi. Born to Gulzar and actress Raakhee, Gulzar joined her father as an assistant to his films and became a writer and director.\n\n2. **Meghna Malik (Indian actress)**: Meghna Malik is an Indian actress who has appeared in various films and TV shows.\n\n3. **Meghana Raj**: Meghana Raj Sarja is an Indian actress who primarily works in Malayalam and Kannada films, along with a few Telugu and Tamil films.\n\nLet me know if you'd like more information about any of these individuals!"
+    },
+    {
+        "role": "user",
+        "content": "Whoismeghna?"
+    },
+    {
+        "role": "assistant",
+        "content": "According to the search results, Meghna Gulzar is an Indian writer, director, and producer. She is best known for directing critically acclaimed films like Talvar and Raazi. Born to Gulzar and actress Raakhee, Gulzar joined her father as an assistant to his films and became a writer and director."
+    },
+    {
+        "role": "user",
+        "content": "Whoismeghna?"
+    },
+    {
+        "role": "assistant",
+        "content": "Meghna Gulzar is an Indian writer, director, and producer. She is best known for directing critically acclaimed films like Talvar and Raazi. Born to Gulzar and actress Raakhee, Gulzar joined her father as an assistant to his films and became a writer and director."
+    },
+    {
+        "role": "user",
+        "content": "Tellaboutmeghna."
+    },
+    {
+        "role": "assistant",
+        "content": "It seems you're referring to a specific context or conversation about Meghna. Based on our previous conversation, I found a search result that mentions \"tell about Meghna\" in the context of a movie subtitle:\n\n\"... tell about Meghna and cry to you, mum and Shreya.\"\n\nIt appears to be a dialogue from a movie, but I couldn't find more information about the context. If you could provide more context or clarify what you're looking for, I'd be happy to help!"
+    },
+    {
+        "role": "user",
+        "content": "Whoismeghana?"
+    },
+    {
+        "role": "assistant",
+        "content": "According to the search results, Meghana Raj is an Indian actress who primarily works in Malayalam and Kannada films, along with a few Telugu and Tamil films."
+    },
+    {
+        "role": "user",
+        "content": "Whoismeghana?"
+    },
+    {
+        "role": "assistant",
+        "content": "Meghana Raj Sarja is an Indian actress who primarily works in Malayalam and Kannada films, along with a few Telugu and Tamil films."
+    },
+    {
+        "role": "user",
+        "content": "Whoismeghna?"
+    },
+    {
+        "role": "assistant",
+        "content": "Meghna Gulzar is an Indian writer, director, and producer. She is best known for directing critically acclaimed films like Talvar and Raazi. Born to Gulzar and actress Raakhee, Gulzar joined her father as an assistant to his films and became a writer and director."
+    },
+    {
+        "role": "user",
+        "content": "Whoismeghana?"
+    },
+    {
+        "role": "assistant",
+        "content": "Meghana Raj Sarja is an Indian actress who primarily works in Malayalam and Kannada films, along with a few Telugu and Tamil films."
+    },
+    {
+        "role": "user",
+        "content": "Whoismeghna?"
+    },
+    {
+        "role": "assistant",
+        "content": "Meghna Gulzar is an Indian writer, director, and producer. She is best known for directing critically acclaimed films like Talvar and Raazi. Born to Gulzar and actress Raakhee, Gulzar joined her father as an assistant to his films and became a writer and director."
+    }
+]
