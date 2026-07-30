@@ -1,0 +1,23 @@
+/* EditorPage.css */
+/* Styles have been moved to Tailwind utility classes in EditorPage.jsx */
+
+.cursor-blink {
+  animation: blink 1s step-end infinite;
+}
+
+@keyframes blink {
+
+  from,
+  to {
+    border-color: transparent;
+  }
+
+  50% {
+    border-color: #4F46E5;
+  }
+}
+
+/* Material Symbols scaling fix if needed */
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 20;
+}
